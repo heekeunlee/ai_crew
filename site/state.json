@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:04:42.370Z",
+  "generatedAt": "2026-11-29T14:00:07.204Z",
   "totals": {
     "outputs": 104,
     "daily": [
@@ -47,7 +47,7 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-11-29T22:00:00.000Z",
       "queued": [],
-      "status": "done",
+      "status": "idle",
       "startedAt": null,
       "lastRunAt": "2026-11-29T07:04:40+09:00",
       "total": 85,
@@ -129,10 +129,10 @@
       "desk": 2,
       "schedule": "0 14 * * *",
       "scheduleNote": "매일 23:00 KST",
-      "nextRunAt": "2026-11-29T14:00:00.000Z",
+      "nextRunAt": "2026-11-30T14:00:00.000Z",
       "queued": [],
-      "status": "idle",
-      "startedAt": null,
+      "status": "working",
+      "startedAt": "2026-11-29T14:00:07.204Z",
       "lastRunAt": "2026-11-28T23:04:20+09:00",
       "total": 1,
       "recent": [
