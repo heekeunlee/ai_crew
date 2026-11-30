@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T00:00:08.332Z",
+  "generatedAt": "2026-11-30T00:02:50.868Z",
   "totals": {
-    "outputs": 105,
+    "outputs": 106,
     "daily": [
       {
         "date": "2026-11-24",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-11-30",
-        "count": 1
+        "count": 2
       }
     ]
   },
@@ -154,11 +154,17 @@
       "scheduleNote": "월요일 09:00 KST",
       "nextRunAt": "2026-12-07T00:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-11-30T00:00:08.332Z",
-      "lastRunAt": "2026-11-23T09:02:48+09:00",
-      "total": 15,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-11-30T09:02:49+09:00",
+      "total": 16,
       "recent": [
+        {
+          "date": "2026-11-30",
+          "summary": "구조·설정 파일이 11-23 점검 이후 전혀 바뀌지 않았고, 이번 주 새 발견도 없다.",
+          "items": 9,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/mechanic/2026-11-30.md"
+        },
         {
           "date": "2026-11-23",
           "summary": "mergeMemory 펜스 필터 버그(#21)가 scout/memory.md에 다시 재발했다. 그 외 구조·설정·워크플로·테스트는 전부 지난주(11-16) 이후 무변경.",
@@ -182,12 +188,6 @@
           "summary": "`mergeMemory` 코드펜스 오염 버그(#21)가 9주 가까이 미수정인 채 scout의 기억까지 번진 것을 이번에 처음 확인했다. 그 외 문서·워크플로·설정·테스트는 모두 정상이다.",
           "items": 1,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/mechanic/2026-11-02.md"
-        },
-        {
-          "date": "2026-10-26",
-          "summary": "라이터의 이번 주 산출물이 실제로는 완성됐지만 네트워크 장애로 GitHub에 올라가지 못한 채 로컬 전용 브랜치에 갇혀 있고, `mergeMemory` 펜스 필터 버그(#21)는 3주째 미수정 상태로 이번 주 메카닉 자신의 기억 파일까지 오염시켰다.",
-          "items": 2,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/mechanic/2026-10-26.md"
         }
       ]
     }
