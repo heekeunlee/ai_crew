@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T22:00:06.510Z",
+  "generatedAt": "2026-12-01T22:04:03.550Z",
   "totals": {
-    "outputs": 107,
+    "outputs": 108,
     "daily": [
       {
         "date": "2026-11-26",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-11-27",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-11-28",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-02",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-02T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-01T22:00:06.510Z",
-      "lastRunAt": "2026-12-01T07:04:34+09:00",
-      "total": 87,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-02T07:04:01+09:00",
+      "total": 88,
       "recent": [
+        {
+          "date": "2026-12-02",
+          "summary": "AI 트레이드가 11월 부진을 하루 만에 되돌렸고, 한국 수출 서프라이즈가 코스피를 끌어올렸다.",
+          "items": 3,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-02.md"
+        },
         {
           "date": "2026-12-01",
           "summary": "미국 증시는 AI·기술주 중심으로 소폭 반등했지만 11월 한 달 전체로는 밀렸고, 한국은 정부의 증시안정펀드 가동으로 하루 만에 6%대 폭등했다.",
@@ -75,12 +81,6 @@
           "summary": "",
           "items": 4,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-11-28.md"
-        },
-        {
-          "date": "2026-11-27",
-          "summary": "한국은행이 기준금리를 3.25%로 올리며 반도체 호황에 베팅했고, 코스피·코스닥은 전일 급락분을 소폭 되돌렸다.",
-          "items": 2,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-11-27.md"
         }
       ]
     },
