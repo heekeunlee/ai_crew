@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T22:00:07.531Z",
+  "generatedAt": "2026-12-02T22:02:55.554Z",
   "totals": {
-    "outputs": 108,
+    "outputs": 109,
     "daily": [
       {
         "date": "2026-11-27",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-11-28",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-11-29",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-03",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-03T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-02T22:00:07.531Z",
-      "lastRunAt": "2026-12-02T07:04:01+09:00",
-      "total": 88,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-03T07:02:53+09:00",
+      "total": 89,
       "recent": [
+        {
+          "date": "2026-12-03",
+          "summary": "미국은 엔비디아 중국 칩 유출 발언發 반도체 조정, 한국은 반도체 수출 호조로 5거래일 연속 상승 — 같은 반도체 이슈가 두 시장에서 반대로 작동했다.",
+          "items": 3,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-03.md"
+        },
         {
           "date": "2026-12-02",
           "summary": "AI 트레이드가 11월 부진을 하루 만에 되돌렸고, 한국 수출 서프라이즈가 코스피를 끌어올렸다.",
@@ -75,12 +81,6 @@
           "summary": "미국 증시는 블랙프라이데이 단축장에서 주간 기준 1년여 만의 최대 상승률을 기록했고, 한국 증시는 외국인 복귀와 반도체 저가매수로 동반 급등하며 숨 고르기 장세로 들어갔다.",
           "items": 2,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-11-29.md"
-        },
-        {
-          "date": "2026-11-28",
-          "summary": "",
-          "items": 4,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-11-28.md"
         }
       ]
     },
