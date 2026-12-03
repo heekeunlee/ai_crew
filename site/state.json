@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T22:00:06.648Z",
+  "generatedAt": "2026-12-03T22:02:49.838Z",
   "totals": {
-    "outputs": 109,
+    "outputs": 110,
     "daily": [
       {
         "date": "2026-11-28",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-11-29",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-11-30",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-04",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-04T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-03T22:00:06.648Z",
-      "lastRunAt": "2026-12-03T07:02:53+09:00",
-      "total": 89,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-04T07:02:48+09:00",
+      "total": 90,
       "recent": [
+        {
+          "date": "2026-12-04",
+          "summary": "NSA의 AI 보안 경고와 앤트로픽의 암호해독 주장이 미국 증시에서 사이버보안·양자컴퓨팅주 급등과 비트코인 급락을 동시에 불렀고, 한국 증시는 외국인·기관 쌍끌이 매수로 한 달 만에 코스피 5500선을 되찾았다.",
+          "items": 3,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-04.md"
+        },
         {
           "date": "2026-12-03",
           "summary": "미국은 엔비디아 중국 칩 유출 발언發 반도체 조정, 한국은 반도체 수출 호조로 5거래일 연속 상승 — 같은 반도체 이슈가 두 시장에서 반대로 작동했다.",
@@ -75,12 +81,6 @@
           "summary": "월요일 KST 근무 — 직전 거래일(금) 마감은 이미 다룬 내용이라 중복이고, 개발자 도구·AI 트렌드 모두 새로 검증 가능한 1차 출처를 찾지 못해 오늘은 실을 항목이 없다.",
           "items": 0,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-11-30.md"
-        },
-        {
-          "date": "2026-11-29",
-          "summary": "미국 증시는 블랙프라이데이 단축장에서 주간 기준 1년여 만의 최대 상승률을 기록했고, 한국 증시는 외국인 복귀와 반도체 저가매수로 동반 급등하며 숨 고르기 장세로 들어갔다.",
-          "items": 2,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-11-29.md"
         }
       ]
     },
