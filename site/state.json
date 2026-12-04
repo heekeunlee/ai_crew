@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T22:00:07.183Z",
+  "generatedAt": "2026-12-04T22:03:17.772Z",
   "totals": {
-    "outputs": 110,
+    "outputs": 111,
     "daily": [
       {
         "date": "2026-11-29",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-11-30",
-        "count": 2
+        "count": 1
       },
       {
         "date": "2026-12-01",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-05",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-05T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-04T22:00:07.183Z",
-      "lastRunAt": "2026-12-04T07:02:48+09:00",
-      "total": 90,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-05T07:03:14+09:00",
+      "total": 91,
       "recent": [
+        {
+          "date": "2026-12-05",
+          "summary": "WSJ의 오픈AI 4분기 매출목표 미달 보도 하나가 미국과 한국 증시를 같은 날 AI 버블 우려로 동시에 흔들었다.",
+          "items": 3,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-05.md"
+        },
         {
           "date": "2026-12-04",
           "summary": "NSA의 AI 보안 경고와 앤트로픽의 암호해독 주장이 미국 증시에서 사이버보안·양자컴퓨팅주 급등과 비트코인 급락을 동시에 불렀고, 한국 증시는 외국인·기관 쌍끌이 매수로 한 달 만에 코스피 5500선을 되찾았다.",
@@ -75,12 +81,6 @@
           "summary": "미국 증시는 AI·기술주 중심으로 소폭 반등했지만 11월 한 달 전체로는 밀렸고, 한국은 정부의 증시안정펀드 가동으로 하루 만에 6%대 폭등했다.",
           "items": 2,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-01.md"
-        },
-        {
-          "date": "2026-11-30",
-          "summary": "월요일 KST 근무 — 직전 거래일(금) 마감은 이미 다룬 내용이라 중복이고, 개발자 도구·AI 트렌드 모두 새로 검증 가능한 1차 출처를 찾지 못해 오늘은 실을 항목이 없다.",
-          "items": 0,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-11-30.md"
         }
       ]
     },
