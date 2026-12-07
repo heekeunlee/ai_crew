@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T00:00:05.831Z",
+  "generatedAt": "2026-12-07T00:03:58.839Z",
   "totals": {
-    "outputs": 113,
+    "outputs": 114,
     "daily": [
       {
         "date": "2026-12-01",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-07",
-        "count": 1
+        "count": 2
       }
     ]
   },
@@ -154,11 +154,17 @@
       "scheduleNote": "월요일 09:00 KST",
       "nextRunAt": "2026-12-14T00:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-07T00:00:05.831Z",
-      "lastRunAt": "2026-11-30T09:02:49+09:00",
-      "total": 16,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-07T09:03:56+09:00",
+      "total": 17,
       "recent": [
+        {
+          "date": "2026-12-07",
+          "summary": "scout/memory.md가 \"줄 수 캡\"을 비웃듯 한 달 만에 4배 가까이 불어났다 — 구조는 지켰지만 내용이 썩었다.",
+          "items": 1,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/mechanic/2026-12-07.md"
+        },
         {
           "date": "2026-11-30",
           "summary": "구조·설정 파일이 11-23 점검 이후 전혀 바뀌지 않았고, 이번 주 새 발견도 없다.",
@@ -182,12 +188,6 @@
           "summary": "이번 주 새 결함 없음. 기존에 추적 중인 이슈들은 그대로 열려 있다.",
           "items": 13,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/mechanic/2026-11-09.md"
-        },
-        {
-          "date": "2026-11-02",
-          "summary": "`mergeMemory` 코드펜스 오염 버그(#21)가 9주 가까이 미수정인 채 scout의 기억까지 번진 것을 이번에 처음 확인했다. 그 외 문서·워크플로·설정·테스트는 모두 정상이다.",
-          "items": 1,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/mechanic/2026-11-02.md"
         }
       ]
     }
