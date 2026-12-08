@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T22:00:05.956Z",
+  "generatedAt": "2026-12-08T22:03:18.953Z",
   "totals": {
-    "outputs": 115,
+    "outputs": 116,
     "daily": [
       {
         "date": "2026-12-03",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-12-04",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-12-05",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-09",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-09T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-08T22:00:05.956Z",
-      "lastRunAt": "2026-12-08T07:02:59+09:00",
-      "total": 94,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-09T07:03:17+09:00",
+      "total": 95,
       "recent": [
+        {
+          "date": "2026-12-09",
+          "summary": "전날 AI주 급락분을 미국·한국 증시가 하루 만에 되돌리며 동반 반등했다.",
+          "items": 2,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-09.md"
+        },
         {
           "date": "2026-12-08",
           "summary": "테슬라-스페이스X 합병 결렬과 엔비디아 회계 리스크가 미국 AI 밸류체인을 흔들었고, 그 불안이 한국 반도체 대형주까지 같은 날 끌어내렸다.",
@@ -75,12 +81,6 @@
           "summary": "WSJ의 오픈AI 4분기 매출목표 미달 보도 하나가 미국과 한국 증시를 같은 날 AI 버블 우려로 동시에 흔들었다.",
           "items": 3,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-05.md"
-        },
-        {
-          "date": "2026-12-04",
-          "summary": "NSA의 AI 보안 경고와 앤트로픽의 암호해독 주장이 미국 증시에서 사이버보안·양자컴퓨팅주 급등과 비트코인 급락을 동시에 불렀고, 한국 증시는 외국인·기관 쌍끌이 매수로 한 달 만에 코스피 5500선을 되찾았다.",
-          "items": 3,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-04.md"
         }
       ]
     },
