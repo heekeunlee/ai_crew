@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T22:00:07.128Z",
+  "generatedAt": "2026-12-09T22:03:02.198Z",
   "totals": {
-    "outputs": 116,
+    "outputs": 117,
     "daily": [
       {
         "date": "2026-12-04",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-12-05",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-12-06",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-10",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-10T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-09T22:00:07.128Z",
-      "lastRunAt": "2026-12-09T07:03:17+09:00",
-      "total": 95,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-10T07:02:59+09:00",
+      "total": 96,
       "recent": [
+        {
+          "date": "2026-12-10",
+          "summary": "FOMC가 기준금리를 0.25%p 올리며 매파적 신호를 던졌고, 한미 증시는 '슈퍼 목요일'을 앞둔 경계감 속에 나란히 숨을 죽였다.",
+          "items": 3,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-10.md"
+        },
         {
           "date": "2026-12-09",
           "summary": "전날 AI주 급락분을 미국·한국 증시가 하루 만에 되돌리며 동반 반등했다.",
@@ -75,12 +81,6 @@
           "summary": "주말 KST 특성상 증시 신규 마감이 없고, 나머지 주제도 검증 가능한 1차 출처를 찾지 못해 오늘은 실을 항목이 없다.",
           "items": 0,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-06.md"
-        },
-        {
-          "date": "2026-12-05",
-          "summary": "WSJ의 오픈AI 4분기 매출목표 미달 보도 하나가 미국과 한국 증시를 같은 날 AI 버블 우려로 동시에 흔들었다.",
-          "items": 3,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-05.md"
         }
       ]
     },
