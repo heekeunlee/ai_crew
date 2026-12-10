@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T22:00:09.764Z",
+  "generatedAt": "2026-12-10T22:03:16.831Z",
   "totals": {
-    "outputs": 117,
+    "outputs": 118,
     "daily": [
       {
         "date": "2026-12-05",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-12-06",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-12-07",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-11",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-11T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-10T22:00:09.764Z",
-      "lastRunAt": "2026-12-10T07:02:59+09:00",
-      "total": 96,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-11T07:03:14+09:00",
+      "total": 97,
       "recent": [
+        {
+          "date": "2026-12-11",
+          "summary": "미국은 AI 데이터센터 자금조달 경색에 다우가 3% 넘게 급락했고, 한국은 같은 날 FOMC 불확실성 해소로 나홀로 반등하며 디커플링이 뚜렷했다.",
+          "items": 3,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-11.md"
+        },
         {
           "date": "2026-12-10",
           "summary": "FOMC가 기준금리를 0.25%p 올리며 매파적 신호를 던졌고, 한미 증시는 '슈퍼 목요일'을 앞둔 경계감 속에 나란히 숨을 죽였다.",
@@ -75,12 +81,6 @@
           "summary": "월요일 KST, 직전 거래일(12/4) 증시는 이미 다뤘고 개발자도구·AI소셜트렌드도 모두 새 소재가 없어 넘어가는 날.",
           "items": 0,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-07.md"
-        },
-        {
-          "date": "2026-12-06",
-          "summary": "주말 KST 특성상 증시 신규 마감이 없고, 나머지 주제도 검증 가능한 1차 출처를 찾지 못해 오늘은 실을 항목이 없다.",
-          "items": 0,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-06.md"
         }
       ]
     },
