@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T22:00:06.393Z",
+  "generatedAt": "2026-12-11T22:04:35.630Z",
   "totals": {
-    "outputs": 118,
+    "outputs": 119,
     "daily": [
       {
         "date": "2026-12-06",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-12-07",
-        "count": 2
+        "count": 1
       },
       {
         "date": "2026-12-08",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-12",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-12T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-11T22:00:06.393Z",
-      "lastRunAt": "2026-12-11T07:03:14+09:00",
-      "total": 97,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-12T07:04:33+09:00",
+      "total": 98,
       "recent": [
+        {
+          "date": "2026-12-12",
+          "summary": "미국 AI주는 전날 충격을 하루 만에 되돌렸지만, 그 충격은 한국 증시를 매도 사이드카까지 끌고 내려갔다.",
+          "items": 3,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-12.md"
+        },
         {
           "date": "2026-12-11",
           "summary": "미국은 AI 데이터센터 자금조달 경색에 다우가 3% 넘게 급락했고, 한국은 같은 날 FOMC 불확실성 해소로 나홀로 반등하며 디커플링이 뚜렷했다.",
@@ -75,12 +81,6 @@
           "summary": "테슬라-스페이스X 합병 결렬과 엔비디아 회계 리스크가 미국 AI 밸류체인을 흔들었고, 그 불안이 한국 반도체 대형주까지 같은 날 끌어내렸다.",
           "items": 4,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-08.md"
-        },
-        {
-          "date": "2026-12-07",
-          "summary": "월요일 KST, 직전 거래일(12/4) 증시는 이미 다뤘고 개발자도구·AI소셜트렌드도 모두 새 소재가 없어 넘어가는 날.",
-          "items": 0,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-07.md"
         }
       ]
     },
