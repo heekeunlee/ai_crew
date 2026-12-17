@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T22:00:05.329Z",
+  "generatedAt": "2026-12-17T22:01:56.594Z",
   "totals": {
-    "outputs": 120,
+    "outputs": 121,
     "daily": [
       {
         "date": "2026-12-12",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-18",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-18T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-17T22:00:05.329Z",
-      "lastRunAt": "2026-12-13T07:02:07+09:00",
-      "total": 99,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-18T07:01:55+09:00",
+      "total": 100,
       "recent": [
+        {
+          "date": "2026-12-18",
+          "summary": "지난 사흘간 급락했던 미국 증시가 반도체주 중심으로 올해 두 번째로 큰 하루 반등을 보였고, 한국 증시도 그 훈풍을 하루 늦게 반영하며 2%대 올랐다.",
+          "items": 3,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-18.md"
+        },
         {
           "date": "2026-12-13",
           "summary": "주말이라 증시는 휴장, 오늘은 Claude Code 업데이트 하나만 건졌다.",
@@ -75,12 +81,6 @@
           "summary": "FOMC가 기준금리를 0.25%p 올리며 매파적 신호를 던졌고, 한미 증시는 '슈퍼 목요일'을 앞둔 경계감 속에 나란히 숨을 죽였다.",
           "items": 3,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-10.md"
-        },
-        {
-          "date": "2026-12-09",
-          "summary": "전날 AI주 급락분을 미국·한국 증시가 하루 만에 되돌리며 동반 반등했다.",
-          "items": 2,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-09.md"
         }
       ]
     },
