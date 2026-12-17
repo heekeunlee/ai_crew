@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:00:05.619Z",
+  "generatedAt": "2026-12-17T14:02:51.749Z",
   "totals": {
     "outputs": 120,
     "daily": [
@@ -13,7 +13,7 @@
       },
       {
         "date": "2026-12-13",
-        "count": 2
+        "count": 1
       },
       {
         "date": "2026-12-14",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-17",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -131,15 +131,15 @@
       "scheduleNote": "매일 23:00 KST",
       "nextRunAt": "2026-12-18T14:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-17T14:00:05.619Z",
-      "lastRunAt": "2026-12-13T23:04:56+09:00",
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-17T23:02:48+09:00",
       "total": 1,
       "recent": [
         {
-          "date": "2026-12-13",
-          "summary": "2026-12-13 갱신 · 자료 28건 · 항목 44건",
-          "items": 44,
+          "date": "2026-12-17",
+          "summary": "2026-12-17 갱신 · 자료 28건 · 항목 46건",
+          "items": 46,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/archive/INDEX.md"
         }
       ]
