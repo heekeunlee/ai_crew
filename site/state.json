@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T22:00:09.348Z",
+  "generatedAt": "2026-12-18T22:02:51.254Z",
   "totals": {
-    "outputs": 121,
+    "outputs": 122,
     "daily": [
       {
         "date": "2026-12-13",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-19",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-19T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-18T22:00:09.348Z",
-      "lastRunAt": "2026-12-18T07:01:55+09:00",
-      "total": 100,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-19T07:02:49+09:00",
+      "total": 101,
       "recent": [
+        {
+          "date": "2026-12-19",
+          "summary": "미국 증시는 사이버보안주 급등에 힘입어 3거래일 연속 반등 마감했고, 한국 증시는 그 훈풍을 일부만 소화하며 숨 고르기에 들어갔다.",
+          "items": 3,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-19.md"
+        },
         {
           "date": "2026-12-18",
           "summary": "지난 사흘간 급락했던 미국 증시가 반도체주 중심으로 올해 두 번째로 큰 하루 반등을 보였고, 한국 증시도 그 훈풍을 하루 늦게 반영하며 2%대 올랐다.",
@@ -75,12 +81,6 @@
           "summary": "미국은 AI 데이터센터 자금조달 경색에 다우가 3% 넘게 급락했고, 한국은 같은 날 FOMC 불확실성 해소로 나홀로 반등하며 디커플링이 뚜렷했다.",
           "items": 3,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-11.md"
-        },
-        {
-          "date": "2026-12-10",
-          "summary": "FOMC가 기준금리를 0.25%p 올리며 매파적 신호를 던졌고, 한미 증시는 '슈퍼 목요일'을 앞둔 경계감 속에 나란히 숨을 죽였다.",
-          "items": 3,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-10.md"
         }
       ]
     },
