@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T22:00:03.583Z",
+  "generatedAt": "2026-12-20T22:01:42.707Z",
   "totals": {
-    "outputs": 123,
+    "outputs": 124,
     "daily": [
       {
         "date": "2026-12-15",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-21",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-21T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-20T22:00:03.583Z",
-      "lastRunAt": "2026-12-20T07:01:40+09:00",
-      "total": 102,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-21T07:01:42+09:00",
+      "total": 103,
       "recent": [
+        {
+          "date": "2026-12-21",
+          "summary": "오늘은 월요일(KST) + 개발자도구 신규 릴리스 없음 + AI 소셜트렌드 구조적 스킵이 겹쳐 다룰 거리가 없는 날이다.",
+          "items": 0,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-21.md"
+        },
         {
           "date": "2026-12-20",
           "summary": "주말이라 증시는 쉬고, Claude Code만 조용히 버전을 하나 더 올렸다.",
@@ -75,12 +81,6 @@
           "summary": "주말이라 증시는 휴장, 오늘은 Claude Code 업데이트 하나만 건졌다.",
           "items": 1,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-13.md"
-        },
-        {
-          "date": "2026-12-12",
-          "summary": "미국 AI주는 전날 충격을 하루 만에 되돌렸지만, 그 충격은 한국 증시를 매도 사이드카까지 끌고 내려갔다.",
-          "items": 3,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-12.md"
         }
       ]
     },
