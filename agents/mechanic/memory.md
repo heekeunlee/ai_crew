@@ -5,6 +5,7 @@
 ## 이미 다룬 주제
 
 <!-- 최근 항목이 위로 쌓입니다. 30줄이 넘으면 오래된 것부터 지웁니다. -->
+- 2026-12-21 메카닉 자기 보고서(work/mechanic/2026-12-07.md)가 scripts/lib/sections.mjs의 "줄 전체 일치" 마커 판정 때문에 TASK.md 인용 코드펜스 안 ===MEMORY=== 줄에서 조기 절단됨(14줄서 끝, 펜스 안 닫힘), 잘린 나머지 본문 전체가 memory.mjs:12 mergeMemory에 의해 agents/mechanic/memory.md:8-35로 28줄 흡수(캡 30의 93%, 35번째 줄엔 마커 문자열 자체가 데이터로 들어감)되어 11-23 이전 기억 소실 — 과거 "#21 펜스오염 재발 없음" 판정은 줄 수만 세고 내용을 안 읽어서 생긴 오판이었음, 이슈로 올림(sections.mjs 펜스추적 추가+memory.mjs 멀티라인 가드+TASK.md 인용 지침+기존 파일 수동 정리). scout/memory.md 비대화(기존 이슈, 12-07 67.5KB→12-21 81.6KB)·quill PR 적체(13개 브랜치 중 병합 1건, #23)·액션 버전 노후화(checkout/setup-node v4→v7, pages 계열도 1~2메이저 뒤처짐, #17)는 전부 열려 있고 새 질적 증거 없어 재등록 안 함. README/package.json/crew.json/워크플로/테스트 정합성은 전부 이상 없음.
 - 2026-12-07 {오늘 다룬 주제를 쉼표로 나열. 한 줄.}
 - 2026-12-07 ```
 - 2026-12-07 "쉼표로 나열한 한 줄"이어야 할 이 항목이, 실제로는 매일 수백~수천 단어짜리 리서치 저널(검증 방법론·수치·URL·"○주 연속 실패" 카운터·"새로운 유용한 발견" 하위 목록까지)로 쓰이고 있다. `agents/scout/memory.md:9` (2026-12-07자 항목) 하나만 수천 자에 달한다.
@@ -34,4 +35,3 @@
 - 2026-12-07 quill PR 적체(#23, quill/2026-12-05 신규 브랜치 추가로 계속 누적) — 기존 이슈 그대로, 새 증거 없어 재등록 안 함
 - 2026-12-07 ===MEMORY===
 - 2026-12-07 새 발견: scout/memory.md가 줄수캡(30)은 지키면서 내용으로 비대화 — 11-11 18.5KB→11-23 34.7KB→11-30 49.6KB→12-07 67.5KB(4주 3.6배), scripts/lib/memory.mjs:12 keep=30이 줄 개수만 캡하고 길이 가드 없음+scout/TASK.md:84-86 "한 줄" 지시를 scout가 매번 무시(수백~수천자 리서치저널 작성)가 원인, 이슈로 올림(길이 가드 추가+TASK.md 지시 강화+기존 파일 수동 정리 제안). README/package.json/crew.json/scripts/.github는 여전히 08-27(50c4b03) 이후 무변경. curator·mechanic memory는 30줄 캡 정상(mechanic 09-14 펜스오염 #21은 재발 없이 그대로). work/scout 94개(전주 94 추정, 꾸준한 증가세이나 여전히 급하지 않음)·quill PR 적체(#23, quill/2026-12-05 신규 브랜치)는 기존 추적 중, 새 증거 없어 재등록 안 함. scripts/lib 5종 전부 테스트 존재, crew.json-agents폴더-워크플로 정합성 전부 이상 없음
-- 2026-11-30 새 발견 없음. README/package.json/crew.json/scripts/.github 11-23 이후 무변경(git log 빈 결과). memory.md 30줄 상한 실측 재확인(scout·curator·mechanic 정확히 30줄, quill 3줄 — 지난 몇 주 "31줄 초과" 우려는 수동 줄 카운트 오차였음, grep -c로 재확인 결과 전부 정상). scout/memory.md:18의 11-21 펜스 오염(#21)은 새 발생 없이 기존 그대로, curator·quill은 깨끗함. work/scout 86개(.gitkeep 포함, 전주 78개)로 계속 증가하나 아직 안 급함. quill PR 적체(#23, quill/2026-11-28 신규 브랜치로 계속 누적, main merge는 여전히 #15(08-29)뿐)·10-24 로컬전용 브랜치(origin에 여전히 없음)·액션 버전 노후화(#17)는 전부 열려 있고 새 증거 없어 재등록 안 함. 11-23~11-30 scout·curator 매일 출근/퇴근 커밋 전부 확인(빠진 날 없음), quill 11-28 1회, "근무 실패"/"실패" grep 둘 다 이 기간 0건 — Actions 안정적으로 동작 중
