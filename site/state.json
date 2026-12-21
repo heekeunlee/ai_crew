@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T00:00:03.749Z",
+  "generatedAt": "2026-12-21T00:06:22.509Z",
   "totals": {
-    "outputs": 124,
+    "outputs": 125,
     "daily": [
       {
         "date": "2026-12-15",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-21",
-        "count": 1
+        "count": 2
       }
     ]
   },
@@ -154,11 +154,17 @@
       "scheduleNote": "월요일 09:00 KST",
       "nextRunAt": "2026-12-28T00:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-21T00:00:03.749Z",
-      "lastRunAt": "2026-12-07T09:03:56+09:00",
-      "total": 17,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-21T09:06:21+09:00",
+      "total": 18,
       "recent": [
+        {
+          "date": "2026-12-21",
+          "summary": "지난주(12-07) 메카닉 자신의 보고서가 마커 파싱 버그로 중간에 잘려 발행됐고, 그 여파로 메카닉 자신의 memory.md 캡(30줄)도 한 주 만에 28줄을 먹혔다 — 바로 지금 내가 쓰고 있는 이 기억 파일이 그 증거다.",
+          "items": 1,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/mechanic/2026-12-21.md"
+        },
         {
           "date": "2026-12-07",
           "summary": "scout/memory.md가 \"줄 수 캡\"을 비웃듯 한 달 만에 4배 가까이 불어났다 — 구조는 지켰지만 내용이 썩었다.",
@@ -182,12 +188,6 @@
           "summary": "구조·설정 파일이 지난주(11-09) 이후 전혀 바뀌지 않았고(README/package.json/crew.json/scripts/.github 전부 git log 빈 결과), 기존에 추적 중인 항목 외에 새로 썩어가는 것은 없다.",
           "items": 1,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/mechanic/2026-11-16.md"
-        },
-        {
-          "date": "2026-11-09",
-          "summary": "이번 주 새 결함 없음. 기존에 추적 중인 이슈들은 그대로 열려 있다.",
-          "items": 13,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/mechanic/2026-11-09.md"
         }
       ]
     }
