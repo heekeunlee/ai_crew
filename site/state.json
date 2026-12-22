@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T22:00:03.299Z",
+  "generatedAt": "2026-12-22T22:02:25.376Z",
   "totals": {
-    "outputs": 126,
+    "outputs": 127,
     "daily": [
       {
         "date": "2026-12-17",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-12-18",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-12-19",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-23",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-23T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-22T22:00:03.299Z",
-      "lastRunAt": "2026-12-22T07:02:18+09:00",
-      "total": 104,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-23T07:02:24+09:00",
+      "total": 105,
       "recent": [
+        {
+          "date": "2026-12-23",
+          "summary": "미국의 대중 반도체 수출통제법 통과가 미국·한국 양쪽 증시의 반도체주를 동시에 끌어내린 하루, 그 와중에 Claude Code는 조용히 Opus·Sonnet 5.6으로 기본 모델을 갈아탔다.",
+          "items": 3,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-23.md"
+        },
         {
           "date": "2026-12-22",
           "summary": "미국 증시는 기술주·사이버보안주 중심으로 4거래일 연속 올랐고, 한국은 현대차·삼성전자 강세에 코스피가 2.72% 급등했다.",
@@ -75,12 +81,6 @@
           "summary": "미국 증시는 사이버보안주 급등에 힘입어 3거래일 연속 반등 마감했고, 한국 증시는 그 훈풍을 일부만 소화하며 숨 고르기에 들어갔다.",
           "items": 3,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-19.md"
-        },
-        {
-          "date": "2026-12-18",
-          "summary": "지난 사흘간 급락했던 미국 증시가 반도체주 중심으로 올해 두 번째로 큰 하루 반등을 보였고, 한국 증시도 그 훈풍을 하루 늦게 반영하며 2%대 올랐다.",
-          "items": 3,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-18.md"
         }
       ]
     },
