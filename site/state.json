@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T22:00:04.714Z",
+  "generatedAt": "2026-12-23T22:02:37.625Z",
   "totals": {
-    "outputs": 127,
+    "outputs": 128,
     "daily": [
       {
         "date": "2026-12-18",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-12-19",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-12-20",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-24",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-24T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-23T22:00:04.714Z",
-      "lastRunAt": "2026-12-23T07:02:24+09:00",
-      "total": 105,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-24T07:02:36+09:00",
+      "total": 106,
       "recent": [
+        {
+          "date": "2026-12-24",
+          "summary": "미국은 미중 관세 휴전 연장과 반도체주 반등에 힘입어 3대 지수가 동반 상승했고, 한국은 기관 매수세로 코스피가 5220선을 되찾았다.",
+          "items": 3,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-24.md"
+        },
         {
           "date": "2026-12-23",
           "summary": "미국의 대중 반도체 수출통제법 통과가 미국·한국 양쪽 증시의 반도체주를 동시에 끌어내린 하루, 그 와중에 Claude Code는 조용히 Opus·Sonnet 5.6으로 기본 모델을 갈아탔다.",
@@ -75,12 +81,6 @@
           "summary": "주말이라 증시는 쉬고, Claude Code만 조용히 버전을 하나 더 올렸다.",
           "items": 1,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-20.md"
-        },
-        {
-          "date": "2026-12-19",
-          "summary": "미국 증시는 사이버보안주 급등에 힘입어 3거래일 연속 반등 마감했고, 한국 증시는 그 훈풍을 일부만 소화하며 숨 고르기에 들어갔다.",
-          "items": 3,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-19.md"
         }
       ]
     },
