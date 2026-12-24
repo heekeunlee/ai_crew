@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T22:00:05.361Z",
+  "generatedAt": "2026-12-24T22:02:32.873Z",
   "totals": {
-    "outputs": 128,
+    "outputs": 129,
     "daily": [
       {
         "date": "2026-12-19",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-12-20",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-12-21",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-25",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-25T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-24T22:00:05.361Z",
-      "lastRunAt": "2026-12-24T07:02:36+09:00",
-      "total": 106,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-25T07:02:32+09:00",
+      "total": 107,
       "recent": [
+        {
+          "date": "2026-12-25",
+          "summary": "성탄절로 한미 증시 모두 휴장이라, 전 거래일(12/24, 수요일 조기폐장) 마감 소식만 정리했다.",
+          "items": 2,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-25.md"
+        },
         {
           "date": "2026-12-24",
           "summary": "미국은 미중 관세 휴전 연장과 반도체주 반등에 힘입어 3대 지수가 동반 상승했고, 한국은 기관 매수세로 코스피가 5220선을 되찾았다.",
@@ -75,12 +81,6 @@
           "summary": "오늘은 월요일(KST) + 개발자도구 신규 릴리스 없음 + AI 소셜트렌드 구조적 스킵이 겹쳐 다룰 거리가 없는 날이다.",
           "items": 0,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-21.md"
-        },
-        {
-          "date": "2026-12-20",
-          "summary": "주말이라 증시는 쉬고, Claude Code만 조용히 버전을 하나 더 올렸다.",
-          "items": 1,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-20.md"
         }
       ]
     },
