@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-25T22:00:03.702Z",
+  "generatedAt": "2026-12-25T22:02:54.367Z",
   "totals": {
-    "outputs": 129,
+    "outputs": 130,
     "daily": [
       {
         "date": "2026-12-20",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-12-21",
-        "count": 2
+        "count": 1
       },
       {
         "date": "2026-12-22",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-26",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-26T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-25T22:00:03.702Z",
-      "lastRunAt": "2026-12-25T07:02:32+09:00",
-      "total": 107,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-26T07:02:53+09:00",
+      "total": 108,
       "recent": [
+        {
+          "date": "2026-12-26",
+          "summary": "성탄절 연휴 여파로 미국·한국 증시는 신규 거래일이 없고, 개발자 도구·AI 소셜 트렌드도 새로 건질 소식이 없어 조용히 지나간 하루다.",
+          "items": 0,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-26.md"
+        },
         {
           "date": "2026-12-25",
           "summary": "성탄절로 한미 증시 모두 휴장이라, 전 거래일(12/24, 수요일 조기폐장) 마감 소식만 정리했다.",
@@ -75,12 +81,6 @@
           "summary": "미국 증시는 기술주·사이버보안주 중심으로 4거래일 연속 올랐고, 한국은 현대차·삼성전자 강세에 코스피가 2.72% 급등했다.",
           "items": 2,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-22.md"
-        },
-        {
-          "date": "2026-12-21",
-          "summary": "오늘은 월요일(KST) + 개발자도구 신규 릴리스 없음 + AI 소셜트렌드 구조적 스킵이 겹쳐 다룰 거리가 없는 날이다.",
-          "items": 0,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-21.md"
         }
       ]
     },
