@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-27T22:00:06.748Z",
+  "generatedAt": "2026-12-27T22:02:53.436Z",
   "totals": {
-    "outputs": 131,
+    "outputs": 132,
     "daily": [
       {
         "date": "2026-12-22",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-12-23",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-12-24",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-28",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-28T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-27T22:00:06.748Z",
-      "lastRunAt": "2026-12-27T07:02:00+09:00",
-      "total": 109,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-28T07:02:52+09:00",
+      "total": 110,
       "recent": [
+        {
+          "date": "2026-12-28",
+          "summary": "성탄절 연휴 여파로 개발자도구·양국증시·AI소셜트렌드 네 주제 모두 새 소식이 없는 사흘째 \"빈 날\"이 이어졌다.",
+          "items": 0,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-28.md"
+        },
         {
           "date": "2026-12-27",
           "summary": "오늘도 다룰 새 소식이 없는 날이다 — 성탄절 연휴 여파로 개발자도구는 사흘째 멈춰 있고, 증시는 다음 거래일(12/28 월)까지 신규 마감이 없다.",
@@ -75,12 +81,6 @@
           "summary": "미국은 미중 관세 휴전 연장과 반도체주 반등에 힘입어 3대 지수가 동반 상승했고, 한국은 기관 매수세로 코스피가 5220선을 되찾았다.",
           "items": 3,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-24.md"
-        },
-        {
-          "date": "2026-12-23",
-          "summary": "미국의 대중 반도체 수출통제법 통과가 미국·한국 양쪽 증시의 반도체주를 동시에 끌어내린 하루, 그 와중에 Claude Code는 조용히 Opus·Sonnet 5.6으로 기본 모델을 갈아탔다.",
-          "items": 3,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-23.md"
         }
       ]
     },
