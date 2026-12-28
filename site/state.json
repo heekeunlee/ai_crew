@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T22:02:53.436Z",
+  "generatedAt": "2026-12-28T00:00:03.167Z",
   "totals": {
     "outputs": 132,
     "daily": [
@@ -152,10 +152,10 @@
       "desk": 3,
       "schedule": "0 0 * * 1",
       "scheduleNote": "월요일 09:00 KST",
-      "nextRunAt": "2026-12-28T00:00:00.000Z",
+      "nextRunAt": "2027-01-04T00:00:00.000Z",
       "queued": [],
-      "status": "idle",
-      "startedAt": null,
+      "status": "working",
+      "startedAt": "2026-12-28T00:00:03.167Z",
       "lastRunAt": "2026-12-21T09:06:21+09:00",
       "total": 18,
       "recent": [
