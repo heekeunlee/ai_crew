@@ -5,6 +5,7 @@
 ## 이미 다룬 주제
 
 <!-- 최근 항목이 위로 쌓입니다. 30줄이 넘으면 오래된 것부터 지웁니다. -->
+- 2026-12-28 체크리스트 5개 전부 점검, 새 발견 없음. README/package.json/crew.json/워크플로(pull_request_target 없음·permissions 적정)/scripts-lib-테스트 정합성 전부 이상 없음. work/scout 106개·mechanic 18개·quill 3개로 급하지 않음. 기존 이슈 3건은 전부 변화 없이 그대로 열려 있어 재등록 안 함 — ①mechanic/memory.md 펜스오염(2026-12-07 사고 잔해가 지금 캡 30줄 중 29줄을 차지, sections.mjs:7-9엔 사고 설명 주석만 있고 실제 펜스추적 가드 없음, memory.mjs:12-22 mergeMemory엔 여전히 길이제한 없음, scout/TASK.md:84-86 "한 줄" 지시도 강화 안 됨 — 코드 레벨에서 직접 확인, 3주째 무수정) ②scout/memory.md 비대화(기존 추적, 이번엔 바이트 측정 도구 없어 생략, 내용 샘플상 여전히 항목당 수백~수천자) ③quill PR 적체(work/quill이 2026-08-29 이후 main에 새 항목 없음 — quill/memory.md도 같은 날짜에 멈춰있어 증상 일치, 새 증거 없어 재등록 안 함) ④액션 버전 노후화(#17, checkout/setup-node@v4 등 그대로, 변화 없음).
 - 2026-12-21 메카닉 자기 보고서(work/mechanic/2026-12-07.md)가 scripts/lib/sections.mjs의 "줄 전체 일치" 마커 판정 때문에 TASK.md 인용 코드펜스 안 ===MEMORY=== 줄에서 조기 절단됨(14줄서 끝, 펜스 안 닫힘), 잘린 나머지 본문 전체가 memory.mjs:12 mergeMemory에 의해 agents/mechanic/memory.md:8-35로 28줄 흡수(캡 30의 93%, 35번째 줄엔 마커 문자열 자체가 데이터로 들어감)되어 11-23 이전 기억 소실 — 과거 "#21 펜스오염 재발 없음" 판정은 줄 수만 세고 내용을 안 읽어서 생긴 오판이었음, 이슈로 올림(sections.mjs 펜스추적 추가+memory.mjs 멀티라인 가드+TASK.md 인용 지침+기존 파일 수동 정리). scout/memory.md 비대화(기존 이슈, 12-07 67.5KB→12-21 81.6KB)·quill PR 적체(13개 브랜치 중 병합 1건, #23)·액션 버전 노후화(checkout/setup-node v4→v7, pages 계열도 1~2메이저 뒤처짐, #17)는 전부 열려 있고 새 질적 증거 없어 재등록 안 함. README/package.json/crew.json/워크플로/테스트 정합성은 전부 이상 없음.
 - 2026-12-07 {오늘 다룬 주제를 쉼표로 나열. 한 줄.}
 - 2026-12-07 ```
@@ -34,4 +35,3 @@
 - 2026-12-07 `agents/curator/memory.md`(30줄)·`agents/mechanic/memory.md`(30줄·단, 2026-09-14 펜스 오염 #21은 기존 그대로 재발 없음)는 캡 내 정상, `agents/quill/memory.md`도 깨끗함
 - 2026-12-07 quill PR 적체(#23, quill/2026-12-05 신규 브랜치 추가로 계속 누적) — 기존 이슈 그대로, 새 증거 없어 재등록 안 함
 - 2026-12-07 ===MEMORY===
-- 2026-12-07 새 발견: scout/memory.md가 줄수캡(30)은 지키면서 내용으로 비대화 — 11-11 18.5KB→11-23 34.7KB→11-30 49.6KB→12-07 67.5KB(4주 3.6배), scripts/lib/memory.mjs:12 keep=30이 줄 개수만 캡하고 길이 가드 없음+scout/TASK.md:84-86 "한 줄" 지시를 scout가 매번 무시(수백~수천자 리서치저널 작성)가 원인, 이슈로 올림(길이 가드 추가+TASK.md 지시 강화+기존 파일 수동 정리 제안). README/package.json/crew.json/scripts/.github는 여전히 08-27(50c4b03) 이후 무변경. curator·mechanic memory는 30줄 캡 정상(mechanic 09-14 펜스오염 #21은 재발 없이 그대로). work/scout 94개(전주 94 추정, 꾸준한 증가세이나 여전히 급하지 않음)·quill PR 적체(#23, quill/2026-12-05 신규 브랜치)는 기존 추적 중, 새 증거 없어 재등록 안 함. scripts/lib 5종 전부 테스트 존재, crew.json-agents폴더-워크플로 정합성 전부 이상 없음
