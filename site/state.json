@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-29T22:00:06.083Z",
+  "generatedAt": "2026-12-29T22:02:25.500Z",
   "totals": {
-    "outputs": 134,
+    "outputs": 135,
     "daily": [
       {
         "date": "2026-12-24",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-12-25",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-12-26",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-30",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-30T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-29T22:00:06.083Z",
-      "lastRunAt": "2026-12-29T07:02:31+09:00",
-      "total": 111,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-30T07:02:24+09:00",
+      "total": 112,
       "recent": [
+        {
+          "date": "2026-12-30",
+          "summary": "미국은 구글 Gemini 모델 유출 사태와 금리 부담으로 숨고르기, 한국은 전날 배당락發 급락을 하루 만에 되돌렸다.",
+          "items": 2,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-30.md"
+        },
         {
           "date": "2026-12-29",
           "summary": "미국 증시는 트럼프의 대중 반도체 수출통제 발효 결정과 쿠바 공습 소식에 소폭 밀렸고, 한국은 배당·세금 관련 개인 매도에 코스피가 2% 넘게 빠졌다.",
@@ -75,12 +81,6 @@
           "summary": "성탄절 연휴 여파로 미국·한국 증시는 신규 거래일이 없고, 개발자 도구·AI 소셜 트렌드도 새로 건질 소식이 없어 조용히 지나간 하루다.",
           "items": 0,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-26.md"
-        },
-        {
-          "date": "2026-12-25",
-          "summary": "성탄절로 한미 증시 모두 휴장이라, 전 거래일(12/24, 수요일 조기폐장) 마감 소식만 정리했다.",
-          "items": 2,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-25.md"
         }
       ]
     },
