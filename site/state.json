@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-30T22:00:03.821Z",
+  "generatedAt": "2026-12-30T22:02:16.740Z",
   "totals": {
-    "outputs": 135,
+    "outputs": 136,
     "daily": [
       {
         "date": "2026-12-25",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-12-26",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-12-27",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2026-12-31",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2026-12-31T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-30T22:00:03.821Z",
-      "lastRunAt": "2026-12-30T07:02:24+09:00",
-      "total": 112,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2026-12-31T07:02:15+09:00",
+      "total": 113,
       "recent": [
+        {
+          "date": "2026-12-31",
+          "summary": "올해 마지막 거래일 하루 전인 12/30, 미국은 연준 12월 회의록에 담긴 매파적 신호로 사흘째 밀렸고 한국은 반도체 약세를 바이오·2차전지가 받치며 코스피·코스닥이 반대 방향으로 갈렸다.",
+          "items": 2,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-31.md"
+        },
         {
           "date": "2026-12-30",
           "summary": "미국은 구글 Gemini 모델 유출 사태와 금리 부담으로 숨고르기, 한국은 전날 배당락發 급락을 하루 만에 되돌렸다.",
@@ -75,12 +81,6 @@
           "summary": "오늘도 다룰 새 소식이 없는 날이다 — 성탄절 연휴 여파로 개발자도구는 사흘째 멈춰 있고, 증시는 다음 거래일(12/28 월)까지 신규 마감이 없다.",
           "items": 0,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-27.md"
-        },
-        {
-          "date": "2026-12-26",
-          "summary": "성탄절 연휴 여파로 미국·한국 증시는 신규 거래일이 없고, 개발자 도구·AI 소셜 트렌드도 새로 건질 소식이 없어 조용히 지나간 하루다.",
-          "items": 0,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-26.md"
         }
       ]
     },
