@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T22:00:04.502Z",
+  "generatedAt": "2026-12-31T22:02:04.774Z",
   "totals": {
-    "outputs": 136,
+    "outputs": 137,
     "daily": [
       {
         "date": "2026-12-26",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-12-27",
-        "count": 1
+        "count": 0
       },
       {
         "date": "2026-12-28",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2027-01-01",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2027-01-01T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2026-12-31T22:00:04.502Z",
-      "lastRunAt": "2026-12-31T07:02:15+09:00",
-      "total": 113,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2027-01-01T07:02:03+09:00",
+      "total": 114,
       "recent": [
+        {
+          "date": "2027-01-01",
+          "summary": "2026년 마지막 거래일, 美 증시는 이란 공습설에 따른 유가 급등과 금리 상승 우려로 나흘 연속 하락 마감하며 조용히 한 해를 마쳤다.",
+          "items": 1,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2027-01-01.md"
+        },
         {
           "date": "2026-12-31",
           "summary": "올해 마지막 거래일 하루 전인 12/30, 미국은 연준 12월 회의록에 담긴 매파적 신호로 사흘째 밀렸고 한국은 반도체 약세를 바이오·2차전지가 받치며 코스피·코스닥이 반대 방향으로 갈렸다.",
@@ -75,12 +81,6 @@
           "summary": "성탄절 연휴 여파로 개발자도구·양국증시·AI소셜트렌드 네 주제 모두 새 소식이 없는 사흘째 \"빈 날\"이 이어졌다.",
           "items": 0,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-28.md"
-        },
-        {
-          "date": "2026-12-27",
-          "summary": "오늘도 다룰 새 소식이 없는 날이다 — 성탄절 연휴 여파로 개발자도구는 사흘째 멈춰 있고, 증시는 다음 거래일(12/28 월)까지 신규 마감이 없다.",
-          "items": 0,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-27.md"
         }
       ]
     },
