@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2027-01-01T22:00:05.927Z",
+  "generatedAt": "2027-01-01T22:01:38.465Z",
   "totals": {
-    "outputs": 137,
+    "outputs": 138,
     "daily": [
       {
         "date": "2026-12-27",
@@ -9,7 +9,7 @@
       },
       {
         "date": "2026-12-28",
-        "count": 2
+        "count": 1
       },
       {
         "date": "2026-12-29",
@@ -29,7 +29,7 @@
       },
       {
         "date": "2027-01-02",
-        "count": 0
+        "count": 1
       }
     ]
   },
@@ -47,11 +47,17 @@
       "scheduleNote": "매일 07:00 KST",
       "nextRunAt": "2027-01-02T22:00:00.000Z",
       "queued": [],
-      "status": "working",
-      "startedAt": "2027-01-01T22:00:05.927Z",
-      "lastRunAt": "2027-01-01T07:02:03+09:00",
-      "total": 114,
+      "status": "done",
+      "startedAt": null,
+      "lastRunAt": "2027-01-02T07:01:37+09:00",
+      "total": 115,
       "recent": [
+        {
+          "date": "2027-01-02",
+          "summary": "신정 연휴로 한미 증시 모두 휴장이고 개발자도구 릴리스도 9일째 멈춰 있어, 오늘은 다룰 만한 새 소식이 없었다.",
+          "items": 0,
+          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2027-01-02.md"
+        },
         {
           "date": "2027-01-01",
           "summary": "2026년 마지막 거래일, 美 증시는 이란 공습설에 따른 유가 급등과 금리 상승 우려로 나흘 연속 하락 마감하며 조용히 한 해를 마쳤다.",
@@ -75,12 +81,6 @@
           "summary": "미국 증시는 트럼프의 대중 반도체 수출통제 발효 결정과 쿠바 공습 소식에 소폭 밀렸고, 한국은 배당·세금 관련 개인 매도에 코스피가 2% 넘게 빠졌다.",
           "items": 2,
           "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-29.md"
-        },
-        {
-          "date": "2026-12-28",
-          "summary": "성탄절 연휴 여파로 개발자도구·양국증시·AI소셜트렌드 네 주제 모두 새 소식이 없는 사흘째 \"빈 날\"이 이어졌다.",
-          "items": 0,
-          "url": "https://github.com/heekeunlee/ai_crew/blob/main/work/scout/2026-12-28.md"
         }
       ]
     },
